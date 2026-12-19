@@ -19,5 +19,5 @@ cargo, C camera, G gear, M mission, P pause, mouse steers too.
 Run `node serve.ts` and open the printed local address, or open
 `game/index.html` in a desktop browser.
 
-Solstice Skies was built for the Best Flight Game bounty on make.fun:
-https://make.fun/bounty/best-flight-game-20261219-1200
+Solstice Skies was built for the
+[Best Flight Game bounty on make.fun](https://make.fun/bounty/best-flight-game-20261219-1200).
